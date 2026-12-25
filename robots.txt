@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://getvexlo.pages.dev/sitemap.xml

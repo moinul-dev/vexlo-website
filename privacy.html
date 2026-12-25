@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vexlo Privacy Policy — Free VPN for Android</title>
+<meta name="description" content="Vexlo privacy policy: no account, no ads or trackers in the app, no personal data collected by Vexlo — and an honest explanation of VPNGate volunteer relays.">
+<link rel="canonical" href="https://getvexlo.pages.dev/privacy">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#070B14">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vexlo">
+<meta property="og:title" content="Vexlo Privacy Policy">
+<meta property="og:description" content="No account, no ads or trackers in the app, no personal data collected by Vexlo — and an honest explanation of VPNGate volunteer relays.">
+<meta property="og:url" content="https://getvexlo.pages.dev/privacy">
+<meta property="og:image" content="https://getvexlo.pages.dev/og-image.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="bg-glow" aria-hidden="true"></div>
+
+<header class="site-header">
+  <a class="brand" href="./" aria-label="Vexlo home">
+    <img src="logo.svg" alt="Vexlo logo" width="38" height="38">
+    <span>Vexlo</span>
+  </a>
+  <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+  <nav class="site-nav" id="siteNav" aria-label="Main">
+    <a href="./#features">Features</a>
+    <a href="./#how">How it works</a>
+    <a href="./#faq">FAQ</a>
+    <a class="btn btn-small" href="./#download">Download free</a>
+  </nav>
+</header>
+
+<main class="prose">
+  <p class="eyebrow">Privacy</p>
+  <h1>Vexlo Privacy Policy</h1>
+  <p class="updated">Last updated: 25 December 2026 · Applies to the Vexlo Android app and this website (getvexlo.pages.dev).</p>
+
+  <h2>The short version</h2>
+  <p>Vexlo is a free Android VPN built by <a href="https://moinul-studio.pages.dev/" rel="noopener">Moinul Studio</a>. It has <strong>no account system</strong>, shows <strong>no ads</strong>, and contains <strong>no advertising or analytics trackers</strong>. Vexlo itself does not collect your personal data. To stay free, it connects you to <strong>free public VPNGate volunteer relays</strong> — and this policy explains honestly what that means for your privacy.</p>
+
+  <h2>What Vexlo collects</h2>
+  <ul>
+    <li><strong>No account data</strong> — there is no sign-up, so we hold no name, email or password for you.</li>
+    <li><strong>No usage analytics</strong> — the app does not report your activity to us.</li>
+    <li><strong>On-device data only</strong> — your favourites, settings and data-usage history are stored locally on your phone and are removed when you uninstall the app.</li>
+  </ul>
+
+  <h2>How the VPN connection works</h2>
+  <p>When you tap Connect, Vexlo opens an encrypted <strong>OpenVPN</strong> tunnel through Android's built-in VPN service to a relay server from the public <a href="https://www.vpngate.net/" rel="noopener">VPNGate</a> list. VPNGate is a long-running academic project; its relays are operated by volunteers around the world, not by Vexlo or Moinul Studio. Your internet traffic exits to the internet from that relay, so websites see the relay's IP address and country instead of yours, and your local network or ISP sees only an encrypted tunnel.</p>
+
+  <h2>The honest part: relay operators</h2>
+  <p>We will not make a blanket “no-logs” claim, because it would not be ours to make. <strong>Like any VPN provider, a relay operator can technically see traffic passing through their server</strong> — for example, which sites a connection goes to — and VPNGate relays may keep connection logs under their own policies, which are outside our control.</p>
+  <p>What this means in practice:</p>
+  <ul>
+    <li>Keep using <strong>HTTPS websites and apps</strong> as normal — their content stays encrypted end-to-end even inside the tunnel.</li>
+    <li>Vexlo is great for everyday privacy: public Wi-Fi, hiding your IP from websites, and accessing content from another country.</li>
+    <li>If your safety depends on anonymity against a determined adversary, consider a paid, independently audited VPN or Tor instead. We would rather tell you that plainly than oversell a free tool.</li>
+  </ul>
+
+  <h2>DNS</h2>
+  <p>Vexlo can use an ad-blocking DNS resolver to filter many ad and tracker domains, or a custom DNS server that you choose. DNS queries are handled by whichever resolver is selected; that resolver can see the domains you look up, as with any DNS service. You can change or disable this in the app settings.</p>
+
+  <h2>Split tunneling</h2>
+  <p>If you enable split tunneling, apps you exclude use your normal connection directly and are not protected by the VPN. Apps you include go through the tunnel as described above.</p>
+
+  <h2>Permissions</h2>
+  <p>Android asks you to approve the VPN connection before Vexlo can connect — this is Android's standard VPN consent dialog. Vexlo uses this only to route your traffic through the relay you choose.</p>
+
+  <h2>This website</h2>
+  <p>getvexlo.pages.dev is a static website. It sets no cookies and runs no analytics or advertising trackers. Download links point to the official GitHub repository.</p>
+
+  <h2>Children</h2>
+  <p>Vexlo is a general-audience utility and is not directed at children. Since we collect no personal data, we hold no data about any user, child or adult.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the updated version will be published on this page with a new “last updated” date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about privacy? Reach Moinul Studio via <a href="https://moinul-studio.pages.dev/" rel="noopener">moinul-studio.pages.dev</a> or the <a href="https://github.com/moinul-dev/vexlo" rel="noopener">Vexlo GitHub repository</a>.</p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-brand">
+    <img src="logo.svg" alt="Vexlo logo" width="34" height="34">
+    <div><strong>Vexlo</strong><span>Free VPN for Android</span></div>
+  </div>
+  <nav class="footer-nav" aria-label="Footer">
+    <a href="./">Home</a>
+    <a href="./#features">Features</a>
+    <a href="./#faq">FAQ</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="https://github.com/moinul-dev/vexlo" rel="noopener">GitHub</a>
+  </nav>
+  <p class="footer-credit">© <span id="year">2026</span> Vexlo · Built by <a href="https://moinul-studio.pages.dev/" rel="noopener">Moinul Studio</a> · Relays provided by the free public <a href="https://www.vpngate.net/" rel="noopener">VPNGate</a> project. Vexlo is not affiliated with VPNGate.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
