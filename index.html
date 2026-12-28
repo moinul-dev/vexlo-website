@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vexlo — Free VPN for Android | No Account, No Ads, OpenVPN</title>
 <meta name="description" content="Vexlo is a free Android VPN with no account and no ads. One-tap OpenVPN to free public VPNGate volunteer relays, with ad-blocking DNS and split tunneling.">
-<link rel="canonical" href="https://getvexlo.pages.dev/">
+<link rel="canonical" href="https://vexlo.moinulstudio.xyz/">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#070B14">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
@@ -14,14 +14,18 @@
 <meta property="og:site_name" content="Vexlo">
 <meta property="og:title" content="Vexlo — Free VPN for Android | No Account, No Ads">
 <meta property="og:description" content="One-tap free VPN for Android. No account, no ads in the app, OpenVPN protocol, live traffic graph, ad-blocking DNS and split tunneling — powered honestly by free public VPNGate volunteer relays.">
-<meta property="og:url" content="https://getvexlo.pages.dev/">
-<meta property="og:image" content="https://getvexlo.pages.dev/og-image.png">
+<meta property="og:url" content="https://vexlo.moinulstudio.xyz/">
+<meta property="og:image" content="https://vexlo.moinulstudio.xyz/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Vexlo — Free VPN for Android | No Account, No Ads">
 <meta name="twitter:description" content="One-tap free VPN for Android. No account, no ads in the app, OpenVPN, live traffic graph, ad-blocking DNS, split tunneling.">
-<meta name="twitter:image" content="https://getvexlo.pages.dev/og-image.png">
+<meta name="twitter:image" content="https://vexlo.moinulstudio.xyz/og-image.png">
+<style>:root{--signal:#8fe388;--scope:#0a0f0d;--amber-warn:#e8b34b}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.eyebrow,.strip strong,.mini-sub{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}</style>
+<script>(function(){try{var t=localStorage.getItem('vexlo-theme');if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='dark';}})();</script>
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">
 {
@@ -33,10 +37,10 @@
       "operatingSystem": "Android",
       "applicationCategory": "UtilitiesApplication",
       "description": "Free Android VPN with no account and no ads in the app. One-tap OpenVPN connections to free public VPNGate volunteer relays, live traffic graph, ad-blocking DNS, custom DNS, split tunneling, speed test, data usage history and favourites.",
-      "url": "https://getvexlo.pages.dev/",
-      "image": "https://getvexlo.pages.dev/og-image.png",
+      "url": "https://vexlo.moinulstudio.xyz/",
+      "image": "https://vexlo.moinulstudio.xyz/og-image.png",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-      "author": { "@type": "Organization", "name": "Moinul Studio", "url": "https://moinul-studio.pages.dev/" }
+      "author": { "@type": "Organization", "name": "Moinul Studio", "url": "https://moinulstudio.xyz/" }
     },
     {
       "@type": "FAQPage",
@@ -60,13 +64,12 @@
 </script>
 </head>
 <body>
-<div class="bg-glow" aria-hidden="true"></div>
-
 <header class="site-header">
   <a class="brand" href="./" aria-label="Vexlo home">
     <img src="logo.svg" alt="Vexlo logo" width="38" height="38">
     <span>Vexlo</span>
   </a>
+  <button class="theme-btn" id="themeBtn" type="button" aria-pressed="false" title="Light / dark scope">Light</button>
   <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
   <nav class="site-nav" id="siteNav" aria-label="Main">
     <a href="/#features">Features</a>
@@ -83,16 +86,16 @@
   <section class="hero">
     <div class="hero-copy">
       <p class="eyebrow"><span class="dot"></span> Free VPN for Android · OpenVPN</p>
-      <h1>One tap.<br><span class="grad">A freer internet.</span></h1>
+      <h1>One tap.<br><span class="sig-em se-1">A freer internet.</span></h1>
       <p class="lede">Vexlo is a free Android VPN with <strong>no account</strong> and <strong>no ads in the app</strong>. Tap once to connect through free public VPNGate volunteer relays around the world — with a live traffic graph, ad-blocking DNS and split tunneling built in.</p>
       <div class="hero-cta">
         <a class="btn btn-primary" href="https://github.com/moinul-dev/vexlo/releases/latest/download/Vexlo-1.0.apk" rel="noopener">⬇ Download APK — free</a>
         <span class="play-soon" aria-label="Google Play coming soon">▶ Google Play <em>coming soon</em></span>
       </div>
       <ul class="hero-points">
-        <li>✓ No sign-up, ever</li>
-        <li>✓ No ads inside the app</li>
-        <li>✓ Honest about how it works</li>
+        <li>No sign-up, ever</li>
+        <li>No ads inside the app</li>
+        <li>Honest about how it works</li>
       </ul>
     </div>
 
@@ -101,7 +104,7 @@
         <div class="phone-notch"></div>
         <div class="app-top">
           <span class="app-brand"><img src="logo.svg" alt="Vexlo logo" width="22" height="22"> Vexlo</span>
-          <span class="app-pill pill-on">● Connected</span>
+          <span class="state-tag state-on">● Connected</span>
         </div>
         <div class="app-server">
           <span class="flag" aria-hidden="true">JP</span>
@@ -143,34 +146,34 @@
 
   <!-- FEATURES -->
   <section id="features" class="section">
-    <p class="eyebrow center">Features</p>
-    <h2 class="center">Everything you need.<br><span class="grad">Nothing you don't.</span></h2>
-    <p class="section-lede center">A focused toolkit for everyday browsing, streaming and public Wi-Fi — without accounts, ads or upsells.</p>
+    <p class="eyebrow eb-features">Features</p>
+    <h2>Everything you need.<br><span class="sig-em se-2">Nothing you don't.</span></h2>
+    <p class="section-lede">A focused toolkit for everyday browsing, streaming and public Wi-Fi — without accounts, ads or upsells.</p>
     <div class="feature-grid">
-      <article class="card reveal"><div class="card-icon">⏻</div><h3>One-tap connect</h3><p>Open Vexlo, tap the big button, you're protected. It picks a healthy relay for you, or reconnects to your last one.</p></article>
-      <article class="card reveal"><div class="card-icon">📈</div><h3>Live traffic graph</h3><p>Watch download and upload speeds in real time on a smooth live graph, with session time and data used at a glance.</p></article>
-      <article class="card reveal"><div class="card-icon">🌍</div><h3>Locations worldwide</h3><p>Browse the live relay list by country with ping and load for each server. The list is dynamic — it refreshes as volunteers come online.</p></article>
-      <article class="card reveal"><div class="card-icon">🛡️</div><h3>Ad-blocking DNS</h3><p>Optional DNS filtering blocks many ad and tracker domains before they load, making pages cleaner and lighter.</p></article>
-      <article class="card reveal"><div class="card-icon">⚙️</div><h3>Custom DNS</h3><p>Prefer your own resolver? Set any DNS server you trust and Vexlo will use it inside the tunnel.</p></article>
-      <article class="card reveal"><div class="card-icon">🔀</div><h3>Split tunneling</h3><p>Choose which apps go through the VPN and which use your normal connection — banking apps direct, browser protected.</p></article>
-      <article class="card reveal"><div class="card-icon">⚡</div><h3>Built-in speed test</h3><p>Measure download, upload and ping without leaving the app, then switch relays if you want more speed.</p></article>
-      <article class="card reveal"><div class="card-icon">🗂️</div><h3>Data usage history</h3><p>See how much data each session used, kept locally on your phone so you can track your usage over time.</p></article>
-      <article class="card reveal"><div class="card-icon">⭐</div><h3>Favourites</h3><p>Star the relays that work best for you and reconnect to them in one tap from your favourites list.</p></article>
+      <article class="card spec spec-01 reveal"><div class="card-icon ci-01" aria-hidden="true">PWR</div><h3>One-tap connect</h3><p>Open Vexlo, tap the big button, you're protected. It picks a healthy relay for you, or reconnects to your last one.</p></article>
+      <article class="card spec spec-02 reveal"><div class="card-icon ci-02" aria-hidden="true">GRF</div><h3>Live traffic graph</h3><p>Watch download and upload speeds in real time on a smooth live graph, with session time and data used at a glance.</p></article>
+      <article class="card spec spec-03 reveal"><div class="card-icon ci-03" aria-hidden="true">LOC</div><h3>Locations worldwide</h3><p>Browse the live relay list by country with ping and load for each server. The list is dynamic — it refreshes as volunteers come online.</p></article>
+      <article class="card spec spec-04 reveal"><div class="card-icon ci-04" aria-hidden="true">DNS</div><h3>Ad-blocking DNS</h3><p>Optional DNS filtering blocks many ad and tracker domains before they load, making pages cleaner and lighter.</p></article>
+      <article class="card spec spec-05 reveal"><div class="card-icon ci-05" aria-hidden="true">CFG</div><h3>Custom DNS</h3><p>Prefer your own resolver? Set any DNS server you trust and Vexlo will use it inside the tunnel.</p></article>
+      <article class="card spec spec-06 reveal"><div class="card-icon ci-06" aria-hidden="true">SPL</div><h3>Split tunneling</h3><p>Choose which apps go through the VPN and which use your normal connection — banking apps direct, browser protected.</p></article>
+      <article class="card spec spec-07 reveal"><div class="card-icon ci-07" aria-hidden="true">SPD</div><h3>Built-in speed test</h3><p>Measure download, upload and ping without leaving the app, then switch relays if you want more speed.</p></article>
+      <article class="card spec spec-08 reveal"><div class="card-icon ci-08" aria-hidden="true">HST</div><h3>Data usage history</h3><p>See how much data each session used, kept locally on your phone so you can track your usage over time.</p></article>
+      <article class="card spec spec-09 reveal"><div class="card-icon ci-09" aria-hidden="true">FAV</div><h3>Favourites</h3><p>Star the relays that work best for you and reconnect to them in one tap from your favourites list.</p></article>
     </div>
   </section>
 
   <!-- HOW IT WORKS -->
   <section id="how" class="section section-alt">
-    <p class="eyebrow center">How it works</p>
-    <h2 class="center">Free because it's <span class="grad">volunteer-powered</span></h2>
-    <p class="section-lede center">Most “free” VPNs pay for servers by selling ads or data. Vexlo takes a different, honest route: it connects you to <strong>VPNGate</strong>, a long-running academic project of free public VPN relays run by volunteers around the world.</p>
+    <p class="eyebrow eb-how">How it works</p>
+    <h2>Free because it's <span class="sig-em se-3">volunteer-powered</span></h2>
+    <p class="section-lede">Most “free” VPNs pay for servers by selling ads or data. Vexlo takes a different, honest route: it connects you to <strong>VPNGate</strong>, a long-running academic project of free public VPN relays run by volunteers around the world.</p>
     <div class="steps">
-      <article class="step reveal"><span class="step-num">1</span><h3>Pick a location</h3><p>Vexlo fetches the live VPNGate relay list — real servers, with country, ping and load. A Bangladesh server appears only when a volunteer there is online.</p></article>
-      <article class="step reveal"><span class="step-num">2</span><h3>Connect with OpenVPN</h3><p>One tap opens an encrypted OpenVPN tunnel through Android's built-in VPN service. Your traffic exits to the internet from the relay's country.</p></article>
-      <article class="step reveal"><span class="step-num">3</span><h3>Browse, watch, test</h3><p>The live graph shows your speeds, the speed test checks your connection, and favourites remember the relays that treated you well.</p></article>
+      <article class="step step-1 reveal"><span class="step-num">1</span><h3>Pick a location</h3><p>Vexlo fetches the live VPNGate relay list — real servers, with country, ping and load. A Bangladesh server appears only when a volunteer there is online.</p></article>
+      <article class="step step-2 reveal"><span class="step-num">2</span><h3>Connect with OpenVPN</h3><p>One tap opens an encrypted OpenVPN tunnel through Android's built-in VPN service. Your traffic exits to the internet from the relay's country.</p></article>
+      <article class="step step-3 reveal"><span class="step-num">3</span><h3>Browse, watch, test</h3><p>The live graph shows your speeds, the speed test checks your connection, and favourites remember the relays that treated you well.</p></article>
     </div>
     <div class="honest-box reveal">
-      <h3>⚖️ The honest trade-offs</h3>
+      <h3>The honest trade-offs</h3>
       <ul>
         <li><strong>Speed and reliability vary.</strong> Each relay is a volunteer's own connection — some are fast, some are slow, and any of them can go offline. That's the price of genuinely free.</li>
         <li><strong>No false “no-logs” claim.</strong> Vexlo itself has no accounts and collects no personal data. But a relay operator can technically see traffic passing through their server, just like any VPN provider. Keep using HTTPS sites and apps as normal.</li>
@@ -181,11 +184,11 @@
 
   <!-- SCREENS -->
   <section id="screens" class="section">
-    <p class="eyebrow center">Inside the app</p>
-    <h2 class="center">Clean, dark, <span class="grad">to the point</span></h2>
-    <p class="section-lede center">Illustrative mockups of the Vexlo interface.</p>
+    <p class="eyebrow eb-screens">Inside the app</p>
+    <h2>Clean, dark, <span class="sig-em se-4">to the point</span></h2>
+    <p class="section-lede">Illustrative mockups of the Vexlo interface.</p>
     <div class="screens">
-      <figure class="screen reveal">
+      <figure class="screen screen-1 reveal">
         <div class="mini-phone">
           <p class="mini-title">Home</p>
           <div class="mini-power">⏻</div>
@@ -195,10 +198,10 @@
         </div>
         <figcaption>One-tap connect + live graph</figcaption>
       </figure>
-      <figure class="screen reveal">
+      <figure class="screen screen-2 reveal">
         <div class="mini-phone">
           <p class="mini-title">Locations</p>
-          <ul class="mini-list">
+          <ul class="mini-list ml-1">
             <li><span>JP · Tokyo</span><b>38 ms</b></li>
             <li><span>KR · Seoul</span><b>52 ms</b></li>
             <li><span>US · California</span><b>171 ms</b></li>
@@ -209,12 +212,12 @@
         </div>
         <figcaption>Worldwide, always dynamic</figcaption>
       </figure>
-      <figure class="screen reveal">
+      <figure class="screen screen-3 reveal">
         <div class="mini-phone">
           <p class="mini-title">Speed test</p>
           <p class="mini-big">42.8</p>
           <p class="mini-sub">Mbps download</p>
-          <ul class="mini-list">
+          <ul class="mini-list ml-2">
             <li><span>Upload</span><b>11.2 Mbps</b></li>
             <li><span>Ping</span><b>39 ms</b></li>
             <li><span>Session data</span><b>318 MB</b></li>
@@ -222,7 +225,7 @@
         </div>
         <figcaption>Speed test + usage history</figcaption>
       </figure>
-      <figure class="screen reveal">
+      <figure class="screen screen-4 reveal">
         <div class="mini-phone">
           <p class="mini-title">Settings</p>
           <ul class="mini-list toggles">
@@ -240,35 +243,35 @@
 
   <!-- PRIVACY -->
   <section id="privacy" class="section section-alt">
-    <p class="eyebrow center">Privacy</p>
-    <h2 class="center">Private by design, <span class="grad">honest by policy</span></h2>
+    <p class="eyebrow eb-privacy">Privacy</p>
+    <h2>Private by design, <span class="sig-em se-5">honest by policy</span></h2>
     <div class="privacy-grid">
-      <article class="card reveal"><div class="card-icon">👤</div><h3>No account, no profile</h3><p>There's nothing to sign up for, so there's no identity attached to your usage. Download, tap, connect.</p></article>
-      <article class="card reveal"><div class="card-icon">🚫</div><h3>No ads, no trackers in the app</h3><p>Vexlo doesn't show ads and doesn't embed advertising or analytics trackers. Your usage history stays on your device.</p></article>
-      <article class="card reveal"><div class="card-icon">🔍</div><h3>Straight talk about relays</h3><p>Traffic passes through a VPNGate volunteer's server, and that operator can technically see it — the same is true of every VPN. We say so plainly instead of hiding behind a “no-logs” badge.</p></article>
+      <article class="card spec spec-10 reveal"><div class="card-icon ci-10" aria-hidden="true">ID</div><h3>No account, no profile</h3><p>There's nothing to sign up for, so there's no identity attached to your usage. Download, tap, connect.</p></article>
+      <article class="card spec spec-11 reveal"><div class="card-icon ci-11" aria-hidden="true">AD</div><h3>No ads, no trackers in the app</h3><p>Vexlo doesn't show ads and doesn't embed advertising or analytics trackers. Your usage history stays on your device.</p></article>
+      <article class="card spec spec-12 reveal"><div class="card-icon ci-12" aria-hidden="true">EYE</div><h3>Straight talk about relays</h3><p>Traffic passes through a VPNGate volunteer's server, and that operator can technically see it — the same is true of every VPN. We say so plainly instead of hiding behind a “no-logs” badge.</p></article>
     </div>
-    <p class="center privacy-link">Read the full <a href="privacy.html">Vexlo Privacy Policy</a>.</p>
+    <p class="privacy-link">Read the full <a href="privacy.html">Vexlo Privacy Policy</a>.</p>
   </section>
 
   <!-- FAQ -->
   <section id="faq" class="section">
-    <p class="eyebrow center">FAQ</p>
-    <h2 class="center">Questions, <span class="grad">answered straight</span></h2>
+    <p class="eyebrow eb-faq">FAQ</p>
+    <h2>Questions, <span class="sig-em se-6">answered straight</span></h2>
     <div class="faq">
-      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Is Vexlo really free?<span>+</span></button><div class="faq-a"><p>Yes — free to download and use, with no account, no subscription and no ads inside the app. It can stay free because it connects to free public VPNGate volunteer relays instead of paid private servers.</p></div></div>
-      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Does Vexlo keep logs?<span>+</span></button><div class="faq-a"><p>Vexlo itself has no account system and collects no personal data. But we won't claim a blanket “no-logs” promise: relays are run by VPNGate volunteers, and like any VPN operator, a relay operator can technically see traffic passing through their server. Keep using HTTPS sites and apps as you normally would.</p></div></div>
-      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Is there a Bangladesh server?<span>+</span></button><div class="faq-a"><p>Only when a volunteer relay in Bangladesh appears in the live VPNGate list. Locations are dynamic — countries appear and disappear as volunteers come online and go offline, so we never promise a fixed country list.</p></div></div>
-      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Why is my speed different on every server?<span>+</span></button><div class="faq-a"><p>Each relay is a volunteer's own connection, so speed and reliability vary by server, distance and load. Vexlo shows ping and load for every relay and includes a built-in speed test, so finding a faster one takes seconds.</p></div></div>
-      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Which protocol does Vexlo use?<span>+</span></button><div class="faq-a"><p>OpenVPN — an open-source, widely audited VPN protocol — running through Android's built-in VPN service. Android will ask you to approve the VPN connection the first time you connect.</p></div></div>
-      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">When is Vexlo coming to Google Play?<span>+</span></button><div class="faq-a"><p>A Google Play release is coming soon. Until then, download the APK from the official GitHub repository below — and only from there, so you know it's the real Vexlo.</p></div></div>
+      <div class="faq-item faq-1 reveal"><button class="faq-q fq-1" aria-expanded="false">Is Vexlo really free?<span>+</span></button><div class="faq-a fa-1"><p>Yes — free to download and use, with no account, no subscription and no ads inside the app. It can stay free because it connects to free public VPNGate volunteer relays instead of paid private servers.</p></div></div>
+      <div class="faq-item faq-2 reveal"><button class="faq-q fq-2" aria-expanded="false">Does Vexlo keep logs?<span>+</span></button><div class="faq-a fa-2"><p>Vexlo itself has no account system and collects no personal data. But we won't claim a blanket “no-logs” promise: relays are run by VPNGate volunteers, and like any VPN operator, a relay operator can technically see traffic passing through their server. Keep using HTTPS sites and apps as you normally would.</p></div></div>
+      <div class="faq-item faq-3 reveal"><button class="faq-q fq-3" aria-expanded="false">Is there a Bangladesh server?<span>+</span></button><div class="faq-a fa-3"><p>Only when a volunteer relay in Bangladesh appears in the live VPNGate list. Locations are dynamic — countries appear and disappear as volunteers come online and go offline, so we never promise a fixed country list.</p></div></div>
+      <div class="faq-item faq-4 reveal"><button class="faq-q fq-4" aria-expanded="false">Why is my speed different on every server?<span>+</span></button><div class="faq-a fa-4"><p>Each relay is a volunteer's own connection, so speed and reliability vary by server, distance and load. Vexlo shows ping and load for every relay and includes a built-in speed test, so finding a faster one takes seconds.</p></div></div>
+      <div class="faq-item faq-5 reveal"><button class="faq-q fq-5" aria-expanded="false">Which protocol does Vexlo use?<span>+</span></button><div class="faq-a fa-5"><p>OpenVPN — an open-source, widely audited VPN protocol — running through Android's built-in VPN service. Android will ask you to approve the VPN connection the first time you connect.</p></div></div>
+      <div class="faq-item faq-6 reveal"><button class="faq-q fq-6" aria-expanded="false">When is Vexlo coming to Google Play?<span>+</span></button><div class="faq-a fa-6"><p>A Google Play release is coming soon. Until then, download the APK from the official GitHub repository below — and only from there, so you know it's the real Vexlo.</p></div></div>
     </div>
   </section>
 
   <!-- DOWNLOAD -->
   <section id="download" class="section download">
     <img src="logo.svg" alt="Vexlo app icon" width="84" height="84" class="download-icon reveal">
-    <h2 class="center reveal">Get Vexlo free today</h2>
-    <p class="section-lede center reveal">No account. No ads. One tap to a freer internet.</p>
+    <h2 class="reveal">Get Vexlo free today</h2>
+    <p class="section-lede reveal">No account. No ads. One tap to a freer internet.</p>
     <div class="hero-cta center reveal">
       <a class="btn btn-primary" href="https://github.com/moinul-dev/vexlo/releases/latest/download/Vexlo-1.0.apk" rel="noopener">⬇ Download APK from GitHub</a>
       <span class="play-soon">▶ Google Play <em>coming soon</em></span>
@@ -289,9 +292,10 @@
     <a href="privacy.html">Privacy Policy</a>
     <a href="https://github.com/moinul-dev/vexlo" rel="noopener">GitHub</a>
   </nav>
-  <p class="footer-credit">© <span id="year">2026</span> Vexlo · Built by <a href="https://moinul-studio.pages.dev/" rel="noopener">Moinul Studio</a> · Relays provided by the free public <a href="https://www.vpngate.net/" rel="noopener">VPNGate</a> project. Vexlo is not affiliated with VPNGate.</p>
+  <p class="footer-credit">© <span id="year">2026</span> Vexlo · Built by <a href="https://moinulstudio.xyz/" rel="noopener">Moinul Studio</a> · Relays provided by the free public <a href="https://www.vpngate.net/" rel="noopener">VPNGate</a> project. Vexlo is not affiliated with VPNGate.</p>
 </footer>
 
 <script src="app.js"></script>
+<script>(function(){var b=document.getElementById('themeBtn');function paint(){var l=document.documentElement.dataset.theme==='light';b.textContent=l?'Dark':'Light';b.setAttribute('aria-pressed',l?'true':'false');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',l?'#eef2ec':'#0a0f0d');}b.addEventListener('click',function(){var n=document.documentElement.dataset.theme==='light'?'dark':'light';document.documentElement.dataset.theme=n;try{localStorage.setItem('vexlo-theme',n);}catch(e){}paint();});paint();})();</script>
 </body>
 </html>
